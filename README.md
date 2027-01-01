@@ -2,9 +2,9 @@
 
 Robert Martinez (REM2) · Preprint
 
-**Latest edition · December 23, 2026** · [View the full paper (PDF, 151 pages)](ERH_v1.pdf) · [Download PDF](https://github.com/rmrhproof-sudo/erh/releases/download/v1/ERH_v1.pdf)
+**Latest edition · December 23, 2026** · [View the full paper (PDF, 151 pages)](ERH_v1.pdf) · [Download PDF](https://github.com/rmrhproof-sudo/erh/releases/download/v1/ERH_v1.pdf) · [LaTeX source](ERH_v1.tex)
 
-[TeX source](https://github.com/rmrhproof-sudo/erh/releases/download/v1/ERH_v1_Source.zip) · [SHA-256 checksums](https://github.com/rmrhproof-sudo/erh/releases/download/v1/SHA256SUMS) · [Release notes](https://github.com/rmrhproof-sudo/erh/releases/tag/v1)
+[Original TeX source (ZIP)](https://github.com/rmrhproof-sudo/erh/releases/download/v1/ERH_v1_Source.zip) · [SHA-256 checksums](https://github.com/rmrhproof-sudo/erh/releases/download/v1/SHA256SUMS) · [Release notes](https://github.com/rmrhproof-sudo/erh/releases/tag/v1)
 
 The paper presents a complete proof in prose of the extended Riemann hypothesis for the Dedekind zeta function of every number field. For the field of rational numbers this is the classical Riemann hypothesis.
 
@@ -19,6 +19,8 @@ Section 42 extends the result on Dirichlet norm twists in the author’s [full p
 Section 43 treats the Hasse–Weil zeta functions of smooth projective varieties whose cohomology is spanned by algebraic cycles and, up to finitely many Euler factors, of varieties of Artin–Tate type.
 
 SHA-256 of the PDF: `2bb3a53778e6cb1be0cb7a5c3fdc61d64baef50c52cd77064f3e45826b87b9df`.
+
+SHA-256 of the LaTeX source: `5736abb21b438e33f059a3c03d5188f510bf968819a5970cc562a69113ed26db`.
 
 ## Earlier versions
 
