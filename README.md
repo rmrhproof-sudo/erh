@@ -2,9 +2,11 @@
 
 Robert Martinez (REM2) · Preprint
 
-**Latest edition · December 23, 2026** · [View PDF (151 pages)](ERH_v1.pdf) · [Download PDF](https://github.com/rmrhproof-sudo/erh/releases/download/v1/ERH_v1.pdf) · [View LaTeX source](ERH_v1.tex) · [Download LaTeX source (ZIP)](https://github.com/rmrhproof-sudo/erh/releases/download/v1/ERH_v1_Source.zip) · [Release notes](https://github.com/rmrhproof-sudo/erh/releases/tag/v1)
+**Latest edition · December 23, 2026** · [View PDF (151 pages)](ERH_v1.pdf) · [Download PDF](https://github.com/rmrhproof-sudo/erh/releases/download/v1/ERH_v1.pdf) · [View LaTeX source](ERH_v1.tex) · [Download LaTeX source](https://raw.githubusercontent.com/rmrhproof-sudo/erh/main/ERH_v1.tex) · [GitHub release](https://github.com/rmrhproof-sudo/erh/releases/tag/v1)
 
-[SHA-256 checksums](https://github.com/rmrhproof-sudo/erh/releases/download/v1/SHA256SUMS)
+[Original six-file source (ZIP)](https://github.com/rmrhproof-sudo/erh/releases/download/v1/ERH_v1_Source.zip) · [Release checksums](https://github.com/rmrhproof-sudo/erh/releases/download/v1/SHA256SUMS)
+
+[Release notes](release-notes.md) · [Repository checksums](SHA256SUMS) · [Citation](CITATION.cff)
 
 The paper presents a complete proof in prose of the extended Riemann hypothesis for the Dedekind zeta function of every number field. For the field of rational numbers this is the classical Riemann hypothesis.
 
@@ -14,7 +16,7 @@ Part II introduces the geometric tensor functionals used in the comparison. Part
 
 The argument adapts the [proof released by OpenAI](https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf) (11 December 2026) and gives a new proof of the lower bound. Part VII develops the tensor theory used in the argument, proving joint convexity for arbitrary interpolation weights and giving a new proof of the mean-width formula for a shared label. Every step in the proof of Theorem 1.1 is proved in the paper or cited from the published literature.
 
-Section 42 extends the result on Dirichlet norm twists in the author’s [full paper](https://github.com/rmrhproof-sudo/grhdlf/releases/tag/v4) from abelian number fields to all number fields. It also derives the conclusion for Artin L-functions given in the [short account](https://github.com/rmrhproof-sudo/grhdlf-short/releases/tag/v4). In the open critical strip, all zeros of finite-order Hecke L-functions and all zeros and poles of Artin L-functions over every number field lie on the critical line.
+Section 42 extends the result on Dirichlet norm twists in the author’s [full paper](https://github.com/rmrhproof-sudo/grhdlf/releases/tag/v4) from abelian number fields to all number fields. It also derives the critical-strip conclusion of Theorem 8.11 in the [short account](https://github.com/rmrhproof-sudo/grhdlf-short/releases/tag/v4). In the open critical strip, all zeros of finite-order Hecke L-functions and all zeros and poles of Artin L-functions over every number field lie on the critical line.
 
 Section 43 treats the Hasse–Weil zeta functions of smooth projective varieties whose cohomology is spanned by algebraic cycles and, up to finitely many Euler factors, of varieties of Artin–Tate type.
 
@@ -22,22 +24,25 @@ SHA-256 of the PDF: `2bb3a53778e6cb1be0cb7a5c3fdc61d64baef50c52cd77064f3e45826b8
 
 SHA-256 of the LaTeX source: `5736abb21b438e33f059a3c03d5188f510bf968819a5970cc562a69113ed26db`.
 
-## Earlier versions
+## Related papers
 
-This is the first edition of *On the Extended Riemann Hypothesis*. Section 42 develops results from the two earlier papers listed below.
+- [On the Generalized Riemann Hypothesis for Dirichlet L-Functions and Abelian Number Fields](https://github.com/rmrhproof-sudo/grhdlf)
+- [On the Generalized Riemann Hypothesis for Dirichlet and Artin L-Functions: A Short Account](https://github.com/rmrhproof-sudo/grhdlf-short)
 
-### On the Generalized Riemann Hypothesis for Dirichlet L-Functions and Abelian Number Fields
+## Editions of the related papers
 
-- [v4 release](https://github.com/rmrhproof-sudo/grhdlf/releases/tag/v4) · Paper dated December 19, 2026 · [View PDF](https://github.com/rmrhproof-sudo/grhdlf/blob/v4/GRH_v4.pdf) · [View LaTeX source](https://github.com/rmrhproof-sudo/grhdlf/blob/main/GRH_v4.tex)
-- [v3c release](https://github.com/rmrhproof-sudo/grhdlf/releases/tag/v3c) · Paper dated December 8, 2026 · [View PDF](https://github.com/rmrhproof-sudo/grhdlf/blob/v3c/GRH_v3c.pdf) · [View LaTeX source](https://github.com/rmrhproof-sudo/grhdlf/blob/main/GRH_v3c.tex)
-- [v3b release](https://github.com/rmrhproof-sudo/grhdlf/releases/tag/v3b) · Paper dated December 6, 2026 · [View PDF](https://github.com/rmrhproof-sudo/grhdlf/blob/v3b/GRH_v3b.pdf) · [View LaTeX source](https://github.com/rmrhproof-sudo/grhdlf/blob/main/GRH_v3b.tex)
-- [v3 release](https://github.com/rmrhproof-sudo/grhdlf/releases/tag/v3) · Paper dated December 1, 2026 · [View PDF](https://github.com/rmrhproof-sudo/grhdlf/blob/v3/GRH_v3.pdf) · [View LaTeX source](https://github.com/rmrhproof-sudo/grhdlf/blob/main/GRH_v3.tex)
-- [v2 release](https://github.com/rmrhproof-sudo/grhdlf/releases/tag/v2) · Paper dated November 28, 2026 · [View PDF](https://github.com/rmrhproof-sudo/grhdlf/blob/v2/GRHDLF_v2.pdf) · [View LaTeX source](https://github.com/rmrhproof-sudo/grhdlf/blob/main/GRHDLF_v2.tex)
-- [v1 release](https://github.com/rmrhproof-sudo/grhdlf/releases/tag/v1) · Paper dated November 26, 2026 · [View PDF](https://github.com/rmrhproof-sudo/grhdlf/blob/v1/GRHDLF.pdf) · [View LaTeX source](https://github.com/rmrhproof-sudo/grhdlf/blob/main/GRHDLF.tex)
+### Full paper
 
-### On the Generalized Riemann Hypothesis for Dirichlet and Artin L-Functions: A Short Account
+- [v4 release](https://github.com/rmrhproof-sudo/grhdlf/releases/tag/v4) · Paper dated December 19, 2026 · [View PDF](https://github.com/rmrhproof-sudo/grhdlf/blob/v4/GRH_v4.pdf) · [View LaTeX source](https://github.com/rmrhproof-sudo/grhdlf/blob/main/GRH_v4.tex) · [Download LaTeX source](https://raw.githubusercontent.com/rmrhproof-sudo/grhdlf/main/GRH_v4.tex)
+- [v3c release](https://github.com/rmrhproof-sudo/grhdlf/releases/tag/v3c) · Paper dated December 8, 2026 · [View PDF](https://github.com/rmrhproof-sudo/grhdlf/blob/v3c/GRH_v3c.pdf) · [View LaTeX source](https://github.com/rmrhproof-sudo/grhdlf/blob/main/GRH_v3c.tex) · [Download LaTeX source](https://raw.githubusercontent.com/rmrhproof-sudo/grhdlf/main/GRH_v3c.tex)
+- [v3b release](https://github.com/rmrhproof-sudo/grhdlf/releases/tag/v3b) · Paper dated December 6, 2026 · [View PDF](https://github.com/rmrhproof-sudo/grhdlf/blob/v3b/GRH_v3b.pdf) · [View LaTeX source](https://github.com/rmrhproof-sudo/grhdlf/blob/main/GRH_v3b.tex) · [Download LaTeX source](https://raw.githubusercontent.com/rmrhproof-sudo/grhdlf/main/GRH_v3b.tex)
+- [v3 release](https://github.com/rmrhproof-sudo/grhdlf/releases/tag/v3) · Paper dated December 1, 2026 · [View PDF](https://github.com/rmrhproof-sudo/grhdlf/blob/v3/GRH_v3.pdf) · [View LaTeX source](https://github.com/rmrhproof-sudo/grhdlf/blob/main/GRH_v3.tex) · [Download LaTeX source](https://raw.githubusercontent.com/rmrhproof-sudo/grhdlf/main/GRH_v3.tex)
+- [v2 release](https://github.com/rmrhproof-sudo/grhdlf/releases/tag/v2) · Paper dated November 28, 2026 · [View PDF](https://github.com/rmrhproof-sudo/grhdlf/blob/v2/GRHDLF_v2.pdf) · [View LaTeX source](https://github.com/rmrhproof-sudo/grhdlf/blob/main/GRHDLF_v2.tex) · [Download LaTeX source](https://raw.githubusercontent.com/rmrhproof-sudo/grhdlf/main/GRHDLF_v2.tex)
+- [v1 release](https://github.com/rmrhproof-sudo/grhdlf/releases/tag/v1) · Paper dated November 26, 2026 · [View PDF](https://github.com/rmrhproof-sudo/grhdlf/blob/v1/GRHDLF.pdf) · [View LaTeX source](https://github.com/rmrhproof-sudo/grhdlf/blob/main/GRHDLF.tex) · [Download LaTeX source](https://raw.githubusercontent.com/rmrhproof-sudo/grhdlf/main/GRHDLF.tex)
 
-- [v4 release](https://github.com/rmrhproof-sudo/grhdlf-short/releases/tag/v4) · Paper dated December 22, 2026 · [View PDF](https://github.com/rmrhproof-sudo/grhdlf-short/blob/v4/GRH_short_v4.pdf) · [View LaTeX source](https://github.com/rmrhproof-sudo/grhdlf-short/blob/main/GRH_short_v4.tex)
-- [v3 release](https://github.com/rmrhproof-sudo/grhdlf-short/releases/tag/v3) · Paper dated December 6, 2026 · [View PDF](https://github.com/rmrhproof-sudo/grhdlf-short/blob/v3/GRH_short_v3.pdf) · [View LaTeX source](https://github.com/rmrhproof-sudo/grhdlf-short/blob/main/GRH_short_v3.tex)
-- [v2 release](https://github.com/rmrhproof-sudo/grhdlf-short/releases/tag/v2) · Paper dated December 2, 2026 · [View PDF](https://github.com/rmrhproof-sudo/grhdlf-short/blob/v2/GRH_short_v2.pdf) · [View LaTeX source](https://github.com/rmrhproof-sudo/grhdlf-short/blob/main/GRH_short_v2.tex)
-- [v1 release](https://github.com/rmrhproof-sudo/grhdlf-short/releases/tag/v1) · Paper dated November 29, 2026 · [View PDF](https://github.com/rmrhproof-sudo/grhdlf-short/blob/v1/GRHDLF_PartI.pdf) · [View LaTeX source](https://github.com/rmrhproof-sudo/grhdlf-short/blob/main/GRHDLF_PartI.tex)
+### Short account
+
+- [v4 release](https://github.com/rmrhproof-sudo/grhdlf-short/releases/tag/v4) · Paper dated December 22, 2026 · [View PDF](https://github.com/rmrhproof-sudo/grhdlf-short/blob/v4/GRH_short_v4.pdf) · [View LaTeX source](https://github.com/rmrhproof-sudo/grhdlf-short/blob/main/GRH_short_v4.tex) · [Download LaTeX source](https://raw.githubusercontent.com/rmrhproof-sudo/grhdlf-short/main/GRH_short_v4.tex)
+- [v3 release](https://github.com/rmrhproof-sudo/grhdlf-short/releases/tag/v3) · Paper dated December 6, 2026 · [View PDF](https://github.com/rmrhproof-sudo/grhdlf-short/blob/v3/GRH_short_v3.pdf) · [View LaTeX source](https://github.com/rmrhproof-sudo/grhdlf-short/blob/main/GRH_short_v3.tex) · [Download LaTeX source](https://raw.githubusercontent.com/rmrhproof-sudo/grhdlf-short/main/GRH_short_v3.tex)
+- [v2 release](https://github.com/rmrhproof-sudo/grhdlf-short/releases/tag/v2) · Paper dated December 2, 2026 · [View PDF](https://github.com/rmrhproof-sudo/grhdlf-short/blob/v2/GRH_short_v2.pdf) · [View LaTeX source](https://github.com/rmrhproof-sudo/grhdlf-short/blob/main/GRH_short_v2.tex) · [Download LaTeX source](https://raw.githubusercontent.com/rmrhproof-sudo/grhdlf-short/main/GRH_short_v2.tex)
+- [v1 release](https://github.com/rmrhproof-sudo/grhdlf-short/releases/tag/v1) · Paper dated November 29, 2026 · [View PDF](https://github.com/rmrhproof-sudo/grhdlf-short/blob/v1/GRHDLF_PartI.pdf) · [View LaTeX source](https://github.com/rmrhproof-sudo/grhdlf-short/blob/main/GRHDLF_PartI.tex) · [Download LaTeX source](https://raw.githubusercontent.com/rmrhproof-sudo/grhdlf-short/main/GRHDLF_PartI.tex)

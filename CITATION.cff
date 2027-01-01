@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the preprint using the preferred citation below."
+title: "On the Extended Riemann Hypothesis"
+authors:
+  - family-names: Martinez
+    given-names: Robert
+version: "v1"
+date-released: "2026-12-31"
+url: "https://github.com/rmrhproof-sudo/erh"
+preferred-citation:
+  type: article
+  title: "On the Extended Riemann Hypothesis"
+  authors:
+    - family-names: Martinez
+      given-names: Robert
+  year: 2026
+  month: 12
+  version: "v1"
+  notes: "Preprint, version 1."
+  url: "https://github.com/rmrhproof-sudo/erh/releases/tag/v1"
