@@ -1,12 +1,12 @@
 # On the Extended Riemann Hypothesis
 
-Robert Martinez (REM2) · Preprint
+**Robert Martinez (REM2) · Preprint**
 
-**Latest edition · December 23, 2026** · [View PDF (151 pages)](ERH_v1.pdf) · [Download PDF](https://github.com/rmrhproof-sudo/erh/releases/download/v1/ERH_v1.pdf) · [View LaTeX source](ERH_v1.tex) · [Download LaTeX source](https://raw.githubusercontent.com/rmrhproof-sudo/erh/main/ERH_v1.tex) · [GitHub release](https://github.com/rmrhproof-sudo/erh/releases/tag/v1)
+**Version 1 · December 23, 2026 · 151 pages**
 
-[Original six-file source (ZIP)](https://github.com/rmrhproof-sudo/erh/releases/download/v1/ERH_v1_Source.zip) · [Release checksums](https://github.com/rmrhproof-sudo/erh/releases/download/v1/SHA256SUMS)
+[View PDF](ERH_v1.pdf) · [Download PDF](https://github.com/rmrhproof-sudo/erh/releases/download/v1/ERH_v1.pdf) · [View LaTeX](ERH_v1.tex) · [Download LaTeX](https://raw.githubusercontent.com/rmrhproof-sudo/erh/main/ERH_v1.tex)
 
-[Release notes](release-notes.md) · [Repository checksums](SHA256SUMS) · [Citation](CITATION.cff)
+[Release notes](release-notes.md) · [Supporting materials](#supporting-materials) · [Checksums](SHA256SUMS) · [Citation](CITATION.cff) · [BibTeX](#bibtex)
 
 The paper presents a complete proof in prose of the extended Riemann hypothesis for the Dedekind zeta function of every number field. For the field of rational numbers this is the classical Riemann hypothesis.
 
@@ -16,9 +16,15 @@ Part II introduces the geometric tensor functionals used in the comparison. Part
 
 The argument adapts the [proof released by OpenAI](https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf) (11 December 2026) and gives a new proof of the lower bound. Part VII develops the tensor theory used in the argument, proving joint convexity for arbitrary interpolation weights and giving a new proof of the mean-width formula for a shared label. Every step in the proof of Theorem 1.1 is proved in the paper or cited from the published literature.
 
-Section 42 extends the result on Dirichlet norm twists in the author’s [full paper](https://github.com/rmrhproof-sudo/grhdlf/releases/tag/v4) from abelian number fields to all number fields. It also derives the critical-strip conclusion of Theorem 8.11 in the [short account](https://github.com/rmrhproof-sudo/grhdlf-short/releases/tag/v4). In the open critical strip, all zeros of finite-order Hecke L-functions and all zeros and poles of Artin L-functions over every number field lie on the critical line.
+Section 42 extends the result on Dirichlet norm twists in the author’s [full paper](https://github.com/rmrhproof-sudo/grhdlf/releases/tag/v4) from abelian number fields to all number fields. It also derives the critical-strip conclusion of Theorem 8.11 in the [short account](https://github.com/rmrhproof-sudo/grhdlf-short/releases/tag/v4). In the open critical strip $0 < \mathrm{Re}(s) < 1$, all zeros of finite-order Hecke $L$-functions and all zeros and poles of Artin $L$-functions over every number field lie on the critical line $\mathrm{Re}(s)=1/2$.
 
 Section 43 treats the Hasse–Weil zeta functions of smooth projective varieties whose cohomology is spanned by algebraic cycles and, up to finitely many Euler factors, of varieties of Artin–Tate type.
+
+## Supporting materials
+
+[GitHub release](https://github.com/rmrhproof-sudo/erh/releases/tag/v1) · [Release checksums](https://github.com/rmrhproof-sudo/erh/releases/download/v1/SHA256SUMS)
+
+[Original six-file source (ZIP)](https://github.com/rmrhproof-sudo/erh/releases/download/v1/ERH_v1_Source.zip)
 
 SHA-256 of the PDF: `2bb3a53778e6cb1be0cb7a5c3fdc61d64baef50c52cd77064f3e45826b87b9df`.
 
@@ -46,3 +52,16 @@ SHA-256 of the LaTeX source: `5736abb21b438e33f059a3c03d5188f510bf968819a5970cc5
 - [v3 release](https://github.com/rmrhproof-sudo/grhdlf-short/releases/tag/v3) · Paper dated December 6, 2026 · [View PDF](https://github.com/rmrhproof-sudo/grhdlf-short/blob/v3/GRH_short_v3.pdf) · [View LaTeX source](https://github.com/rmrhproof-sudo/grhdlf-short/blob/main/GRH_short_v3.tex) · [Download LaTeX source](https://raw.githubusercontent.com/rmrhproof-sudo/grhdlf-short/main/GRH_short_v3.tex)
 - [v2 release](https://github.com/rmrhproof-sudo/grhdlf-short/releases/tag/v2) · Paper dated December 2, 2026 · [View PDF](https://github.com/rmrhproof-sudo/grhdlf-short/blob/v2/GRH_short_v2.pdf) · [View LaTeX source](https://github.com/rmrhproof-sudo/grhdlf-short/blob/main/GRH_short_v2.tex) · [Download LaTeX source](https://raw.githubusercontent.com/rmrhproof-sudo/grhdlf-short/main/GRH_short_v2.tex)
 - [v1 release](https://github.com/rmrhproof-sudo/grhdlf-short/releases/tag/v1) · Paper dated November 29, 2026 · [View PDF](https://github.com/rmrhproof-sudo/grhdlf-short/blob/v1/GRHDLF_PartI.pdf) · [View LaTeX source](https://github.com/rmrhproof-sudo/grhdlf-short/blob/main/GRHDLF_PartI.tex) · [Download LaTeX source](https://raw.githubusercontent.com/rmrhproof-sudo/grhdlf-short/main/GRHDLF_PartI.tex)
+
+## BibTeX
+
+```bibtex
+@misc{Martinez2026ERH,
+  author       = {Martinez, Robert},
+  title        = {{On the Extended Riemann Hypothesis}},
+  year         = {2026},
+  month        = dec,
+  howpublished = {Preprint, version 1},
+  url          = {https://github.com/rmrhproof-sudo/erh/releases/tag/v1}
+}
+```
